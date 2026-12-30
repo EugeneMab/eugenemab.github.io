@@ -30,6 +30,6 @@
   "overrides": {
     "compression": "1.8.2",
     "glob": "^14.0.9",
-    "minimatch": "^11.0.22"
+    "minimatch": "^11.0.31"
   }
 }
