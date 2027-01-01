@@ -100,7 +100,7 @@ const TopButtonPane: React.FC = () => {
             <button
               title="Send Message (Strong)"
               className={clsx(
-                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0',
+                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0 cursor-pointer',
                 activeMode === 'message' ? 'border-black scale-110' : 'border-gray-300'
               )}
               onClick={() => {
@@ -114,7 +114,7 @@ const TopButtonPane: React.FC = () => {
             <button
               title="Send Message (Weak)"
               className={clsx(
-                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0',
+                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0 cursor-pointer',
                 activeMode === 'weak-message' ? 'border-black scale-110' : 'border-gray-300'
               )}
               onClick={() => {
@@ -128,7 +128,7 @@ const TopButtonPane: React.FC = () => {
             <button
               title="Send Message (Bidirectional)"
               className={clsx(
-                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0',
+                'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity shrink-0 cursor-pointer',
                 activeMode === 'bidirectional-message'
                   ? 'border-black scale-110'
                   : 'border-gray-300'
@@ -153,7 +153,7 @@ const TopButtonPane: React.FC = () => {
                     key={idx}
                     title={`Team ${idx + 1}`}
                     className={clsx(
-                      'w-6 h-6 rounded-full border-2 transition-all hover:scale-110',
+                      'w-6 h-6 rounded-full border-2 transition-all hover:scale-110 cursor-pointer',
                       activeMode === mode ? 'border-black scale-125' : 'border-gray-200'
                     )}
                     style={{ backgroundColor: color }}
@@ -171,7 +171,7 @@ const TopButtonPane: React.FC = () => {
             <button
               title="Eraser Mode"
               className={clsx(
-                'w-10 h-10 border-2 rounded flex items-center justify-center hover:opacity-80 transition-opacity shrink-0',
+                'w-10 h-10 border-2 rounded flex items-center justify-center hover:opacity-80 transition-opacity shrink-0 cursor-pointer',
                 activeMode === 'eraser' ? 'border-black scale-110 bg-gray-200' : 'border-gray-300'
               )}
               onClick={() => {
@@ -203,7 +203,7 @@ const TopButtonPane: React.FC = () => {
                 title={currentFolderPath === '.' ? '/' : currentFolderPath}
                 onClick={() => setIsTitleOpen(!isTitleOpen)}
                 className={clsx(
-                  'p-2 rounded hover:bg-gray-100 transition-colors flex items-center justify-center',
+                  'p-2 rounded hover:bg-gray-100 transition-colors flex items-center justify-center cursor-pointer',
                   isTitleOpen ? 'bg-gray-100 text-blue-600' : 'text-gray-500'
                 )}
               >
@@ -242,7 +242,7 @@ const TopButtonPane: React.FC = () => {
             {/* Undo Last Action */}
             <button
               title="Undo"
-              className="p-2 hover:bg-gray-100 rounded text-gray-700 shrink-0"
+              className="p-2 hover:bg-gray-100 rounded text-gray-700 shrink-0 cursor-pointer"
               onClick={() => {
                 return undo();
               }}
@@ -257,7 +257,7 @@ const TopButtonPane: React.FC = () => {
         {/* Switch Layout Button */}
         <button
           title="Switch to Horizontal Menu"
-          className="p-2 hover:bg-gray-100 rounded text-gray-700 transition-colors shrink-0"
+          className="p-2 hover:bg-gray-100 rounded text-gray-700 transition-colors shrink-0 cursor-pointer"
           onClick={() => {
             return toggleMenuOrientation();
           }}
@@ -268,7 +268,7 @@ const TopButtonPane: React.FC = () => {
         {/* Open Button */}
         <button
           title="Open Folder"
-          className="p-2 hover:bg-gray-100 rounded text-blue-600 transition-colors shrink-0"
+          className="p-2 hover:bg-gray-100 rounded text-blue-600 transition-colors shrink-0 cursor-pointer"
           onClick={() => {
             return setIsModalOpen(true);
           }}
@@ -295,7 +295,7 @@ const TopButtonPane: React.FC = () => {
           <button
             title="Send Message (Strong)"
             className={clsx(
-              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity',
+              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity cursor-pointer',
               activeMode === 'message' ? 'border-black scale-110' : 'border-gray-300'
             )}
             onClick={() => {
@@ -309,7 +309,7 @@ const TopButtonPane: React.FC = () => {
           <button
             title="Send Message (Weak)"
             className={clsx(
-              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity',
+              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity cursor-pointer',
               activeMode === 'weak-message' ? 'border-black scale-110' : 'border-gray-300'
             )}
             onClick={() => {
@@ -323,7 +323,7 @@ const TopButtonPane: React.FC = () => {
           <button
             title="Send Message (Bidirectional)"
             className={clsx(
-              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity',
+              'w-10 h-10 border-2 rounded flex overflow-hidden hover:opacity-80 transition-opacity cursor-pointer',
               activeMode === 'bidirectional-message' ? 'border-black scale-110' : 'border-gray-300'
             )}
             onClick={() => {
@@ -346,7 +346,7 @@ const TopButtonPane: React.FC = () => {
                   key={idx}
                   title={`Team ${idx + 1}`}
                   className={clsx(
-                    'w-7 h-7 rounded-full border-2 transition-all hover:scale-110',
+                    'w-7 h-7 rounded-full border-2 transition-all hover:scale-110 cursor-pointer',
                     activeMode === mode ? 'border-black scale-125' : 'border-gray-200'
                   )}
                   style={{ backgroundColor: color }}
@@ -364,7 +364,7 @@ const TopButtonPane: React.FC = () => {
           <button
             title="Eraser Mode"
             className={clsx(
-              'w-10 h-10 border-2 rounded flex items-center justify-center hover:opacity-80 transition-opacity',
+              'w-10 h-10 border-2 rounded flex items-center justify-center hover:opacity-80 transition-opacity cursor-pointer',
               activeMode === 'eraser' ? 'border-black scale-110 bg-gray-200' : 'border-gray-300'
             )}
             onClick={() => {
@@ -423,7 +423,7 @@ const TopButtonPane: React.FC = () => {
           {/* Undo Last Action */}
           <button
             title="Undo"
-            className="p-2 hover:bg-gray-100 rounded text-gray-700"
+            className="p-2 hover:bg-gray-100 rounded text-gray-700 cursor-pointer"
             onClick={() => {
               return undo();
             }}
@@ -438,7 +438,7 @@ const TopButtonPane: React.FC = () => {
       {/* Switch Layout Button */}
       <button
         title="Switch to Vertical Menu"
-        className="p-2 hover:bg-gray-100 rounded text-gray-700 transition-colors"
+        className="p-2 hover:bg-gray-100 rounded text-gray-700 transition-colors cursor-pointer"
         onClick={() => {
           return toggleMenuOrientation();
         }}
@@ -449,7 +449,7 @@ const TopButtonPane: React.FC = () => {
       {/* Open Button */}
       <button
         title="Open Folder"
-        className="p-2 hover:bg-gray-100 rounded text-blue-600 transition-colors"
+        className="p-2 hover:bg-gray-100 rounded text-blue-600 transition-colors cursor-pointer"
         onClick={() => {
           return setIsModalOpen(true);
         }}
