@@ -246,7 +246,7 @@ const NavigationPane: React.FC = () => {
       className="w-64 bg-[#8B008B] text-white flex flex-col h-full shrink-0 relative z-30 overflow-x-hidden"
     >
       <button
-        className="p-4 text-xl font-bold border-b border-pink-800/50 text-left hover:bg-[#9B109B] transition-colors bg-[#8B008B] shrink-0"
+        className="p-4 text-xl font-bold border-b border-pink-800/50 text-left hover:bg-[#9B109B] transition-colors bg-[#8B008B] shrink-0 cursor-pointer"
         onClick={() => {
           return fullRefresh();
         }}
@@ -304,7 +304,7 @@ const NavigationPane: React.FC = () => {
                   </div>
                   <div className="relative shrink-0 pr-1">
                     <button
-                      className="py-0 px-2 hover:bg-pink-800/30 text-white/70 hover:text-white"
+                      className="py-0 px-2 hover:bg-pink-800/30 text-white/70 hover:text-white cursor-pointer"
                       onClick={(e) => {
                         return handleToggleDropdown(e, 'episode', episode.id);
                       }}
@@ -392,7 +392,7 @@ const NavigationPane: React.FC = () => {
                         <div className="relative shrink-0 pr-1">
                           <button
                             className={clsx(
-                              'p-2 hover:bg-pink-800/30 text-pink-200 group-hover:block hover:text-white',
+                              'p-2 hover:bg-pink-800/30 text-pink-200 group-hover:block hover:text-white cursor-pointer',
                               openDropdown?.id === event.id ? 'block' : 'hidden'
                             )}
                             onClick={(e) => {

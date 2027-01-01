@@ -59,7 +59,7 @@ const PopupSlider: React.FC<PopupSliderProps> = ({
           return setIsOpen(!isOpen);
         }}
         className={clsx(
-          'p-2 rounded hover:bg-gray-100 transition-colors flex items-center justify-center',
+          'p-2 rounded hover:bg-gray-100 transition-colors flex items-center justify-center cursor-pointer',
           isOpen ? 'bg-gray-100 text-blue-600' : 'text-gray-500'
         )}
       >
