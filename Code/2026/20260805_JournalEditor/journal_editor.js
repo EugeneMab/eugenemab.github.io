@@ -426,7 +426,7 @@ async function main() {
 
   const now = new Date();
   const currentYear = now.getFullYear();
-  const journalDir = 'C:\\D\\Personal\\2026\\MabSurface';
+  const journalDir = `C:\\D\\Personal\\${currentYear}\\MabSurface`;
   const journalFileName = `Home.${currentYear}.mabsurface.txt`;
   const filePath = path.join(journalDir, journalFileName);
 
